@@ -1,4 +1,9 @@
+.venv/
 venv/
 __pycache__/
-*.pyc
-guardrail.db
+*.py[cod]
+.env
+*.db
+.pytest_cache/
+.coverage
+htmlcov/
